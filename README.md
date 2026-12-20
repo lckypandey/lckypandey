@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lckypandey"><img src="https://www.gitskins.com/api/section/hero?username=lckypandey&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234894322%3Fu%3Ddf31f0d510a36215d665584fdb541e12e37f5264%26v%3D4" alt="lckypandey hero visual" /></a>
 </p>
 
-**Lalit Panday** · Frontend or full-stack engineer
+**Lalit Panday** · Student | Learning
 
 ## Currently learning
 
@@ -105,4 +105,4 @@ A selected project from this GitHub profile.<br/>
 
 <a href="https://github.com/lckypandey">GitHub</a>
 
-<p align="center"><sub>Lalit Mohan Panday · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lckypandey">GitSkins</a></sub></p>
+<p align="center"><sub>Lalit   Panday · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lckypandey">GitSkins</a></sub></p>
